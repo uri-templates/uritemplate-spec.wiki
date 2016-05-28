@@ -18,7 +18,7 @@ Implementations of the URI Template specification, [RFC6570](http://tools.ietf.o
 * Javascript - [uritemplate-js](https://github.com/fxa/uritemplate-js) (level 4)
 * Javascript - [uri-templates](https://github.com/geraintluff/uri-templates) (level 4)
 * Javascript - [uri-template](https://github.com/grncdr/uri-template) (?)
-* Javascript - [URIjs](https://www.npmjs.org/package/URIjs) (level 4)
+* Javascript - [URIjs](https://github.com/medialize/URI.js) (level 4)
 * Objective-C - [CSURITemplate](https://github.com/cogenta/CSURITemplate) (level 4)
 * Perl - [URI::Template](http://search.cpan.org/dist/URI-Template/) (level 4)
 * PHP - [Guzzle](https://github.com/guzzle/guzzle) (level 4)
