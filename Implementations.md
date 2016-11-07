@@ -4,7 +4,7 @@ Implementations of the URI Template specification, [RFC6570](http://tools.ietf.o
 
 **Implementers note**: a [common test suite](https://github.com/uri-templates/uritemplate-test) is being collected.
 
-* C# - [UriTemplates](https://github.com/tavis-software/Tavis.UriTemplates) (level 4)
+* C# - [Tavis.UriTemplates](https://github.com/tavis-software/Tavis.UriTemplates) (level 4)
 * C# - [Resta.UriTemplates](https://github.com/a7b0/uri-templates) (level 4)
 * Clojure - [uritemplate](https://bitbucket.org/dfa/uritemplate) (?)
 * Clojure - [uritemplates-clj](https://github.com/mwkuster/uritemplate-clj) (level 4)
