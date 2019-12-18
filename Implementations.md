@@ -12,6 +12,7 @@ Implementations of the URI Template specification, [RFC6570](http://tools.ietf.o
 * Dart - [uri.dart](https://github.com/google/uri.dart) (level 4)
 * Eiffel - [EiffelWebFramework](https://github.com/EiffelWebFramework/EWF/tree/master/library/text/parser/uri_template) (?)
 * Elixir - [ex-uri-template](https://github.com/pezra/ex-uri-template) (level 3)
+* Erlang - [Cowlib's cow_uri_template](https://github.com/ninenines/cowlib/blob/master/src/cow_uri_template.erl) (level 4)
 * Go - [uritemplates](https://github.com/jtacoma/uritemplates) (level 4)
 * Java - [Handy-URI-Templates](https://github.com/damnhandy/Handy-URI-Templates) (level 4)
 * Java - [uritemplate](https://github.com/Cloudname/uritemplate) (?)
