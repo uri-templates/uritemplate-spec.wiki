@@ -16,7 +16,7 @@ Implementations of the URI Template specification, [RFC6570](http://tools.ietf.o
 * Go - [uritemplates](https://github.com/jtacoma/uritemplates) (level 4)
 * Java - [Handy-URI-Templates](https://github.com/damnhandy/Handy-URI-Templates) (level 4)
 * Java - [uritemplate](https://github.com/Cloudname/uritemplate) (?)
-* Java - [uri-template](https://github.com/fge/uri-template) (level 4)
+* Java - [uri-template](https://github.com/java-json-tools/uri-template) (level 4)
 * Javascript - [uritemplate-js](https://github.com/fxa/uritemplate-js) (level 4)
 * Javascript - [uri-templates](https://github.com/geraintluff/uri-templates) (level 4)
 * Javascript - [uri-template](https://github.com/grncdr/uri-template) (?)
