@@ -6,6 +6,7 @@ Implementations of the URI Template specification, [RFC6570](http://tools.ietf.o
 
 * C# / Go / Java / PHP / Python / Ruby / Swift / TypeScript - [std-uritemplate](https://github.com/std-uritemplate/std-uritemplate) (level 4)
 * C# - [Tavis.UriTemplates](https://github.com/tavis-software/Tavis.UriTemplates) (level 4)
+* C# - [Corvus.UriTemplates](https://github.com/corvus-dotnet/Corvus.UriTemplates) (level 4)
 * C# - [Resta.UriTemplates](https://github.com/a7b0/uri-templates) (level 4)
 * C++ - [uritemplate-cpp](https://github.com/ReturnZero23/uritemplate-cpp) (level 4)
 * Clojure - [uritemplate](https://bitbucket.org/dfa/uritemplate) (?)
